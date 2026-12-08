@@ -1,8 +1,8 @@
-# SEO & Theme Engine
+# SEO & Theme Engine (`v2.9.14`)
 
 > Official plugin extension for the **[Domain-System OS](https://github.com/hadelrachid/domain-system)** ecosystem.
 
-Search engine optimization, asset minification, dynamic meta tags, and PageSpeed audit tools.
+Search engine optimization, asset minification pipeline, dynamic meta tags, public SEO feeds (`/sitemap.xml`, `/robots.txt`, `/feed/google-shopping.xml`), and official **Google PageSpeed Insights API v5** auditing across all 4 Lighthouse pillars (displaying Lighthouse version, final audited URL, and detailed failed audits for Performance, CLS, SEO, Accessibility, and Best Practices).
 
 ---
 

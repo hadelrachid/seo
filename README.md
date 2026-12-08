@@ -1,8 +1,8 @@
-# SEO & Theme Engine
+# SEO & Theme Engine (`v2.9.14`)
 
 > Extensao oficial para o ecossistema **[Domain-System OS](https://github.com/hadelrachid/domain-system)**.
 
-Otimização para mecanismos de busca, compressão de assets, meta tags dinâmicas e auditoria PageSpeed.
+Otimização para mecanismos de busca, pipeline de minificação de assets, meta tags dinâmicas, feeds públicos (`/sitemap.xml`, `/robots.txt`, `/feed/google-shopping.xml`) e auditoria oficial **Google PageSpeed Insights API v5** com transparência dos 4 pilares Lighthouse (exibindo versão do Lighthouse, URL final auditada e lista detalhada de auditorias reprovadas em Performance, CLS, SEO, Acessibilidade e Práticas Recomendadas).
 
 ---
 
